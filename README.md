@@ -115,11 +115,3 @@ streamlit run dashboard/dashboard.py
 
 ---
 
-## 👤 Author
-
-**[Your Name]**  
-Data Analyst | Python • SQL • Power BI • Machine Learning  
-📧 your.email@gmail.com | 🔗 linkedin.com/in/yourprofile | 💻 github.com/Nithish464
-
----
-*Synthetic dataset generated for portfolio demonstration purposes.*
